@@ -1,10 +1,3 @@
-# Data analysis projects
-Welcome to my GitHub portfolio!
-This repository showcases a selection of projects built with Excel / Google Sheets, Python, Power BI and SQL to demonstrate my analytical and problem-solving skills.
-I created this portfolio to complement my CV and provide practical examples of how I approach data-driven tasks and analytical challenges.
-Feel free to explore the repositories and check out the projects!
-
-
 # Financial data manipulation - Project Overview
 
 This project demonstrates practical analytical tasks performed using Google Sheets / Excel, including data manipulation, reporting automation, pivot tables, and trend analysis.
